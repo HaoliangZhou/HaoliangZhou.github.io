@@ -17,7 +17,7 @@ author_profile: false
         <p class="home-hero__lead">我目前是一名<a href="https://www.tjut.edu.cn" class="link-accent">天津理工大学</a>计算机科学与工程学院<a href="https://imaclab.com/" class="link-accent">智能媒体分析与计算实验室</a>的三年级博士生, 师从<a href="https://ia.cas.cn/rcdw/jcqn/202404/t20240422_7129942.html" class="link-accent">徐常胜</a>研究员(国家杰青, IEEE/IAPR/CCF/CSIG Fellow)和<a href="https://cs.tjut.edu.cn/info/1226/1795.htm" class="link-accent">张飞飞</a>教授。在此之前, 我分别于2021年和2024年在<a href="https://www.just.edu.cn/" class="link-accent">江苏科技大学</a>获得了学士和硕士(导师: <a href="https://mypage.just.edu.cn/jsjkxgc/hsc/list.htm" class="link-accent">黄树成</a>教授)学位。</p>
         <div class="home-hero__actions" aria-label="主要链接">
           <a class="action-button action-button--primary" href="#-publications"><i class="fas fa-book-open" aria-hidden="true"></i><span>学术论文</span></a>
-          <a class="action-button" href="https://github.com/HaoliangZhou/HaoliangZhou.github.io/blob/master/docs/resume_chinese.pdf"><i class="fas fa-file-alt" aria-hidden="true"></i><span>简历</span></a>
+          <a class="action-button" href="{{ '/files/resume_hlzhou.pdf' | relative_url }}"><i class="fas fa-file-alt" aria-hidden="true"></i><span>简历</span></a>
           <a class="action-button" href="mailto:haoliangzhou6@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i><span>联系我</span></a>
           <a class="action-button" href="https://github.com/HaoliangZhou"><i class="fab fa-github" aria-hidden="true"></i><span>GitHub</span></a>
         </div>
@@ -120,7 +120,9 @@ author_profile: false
       <div class="authors"><span class="accent-text">Haoliang Zhou</span><span class="author-star" title="第一作者" aria-label="第一作者">⭐️</span>, Feifei Zhang, Changsheng Xu</div>
       <div class="venue">34th ACM International Conference on Multimedia (ACM MM 2026). Rio de Janeiro, Brazil.</div>
       <div class="links">
-        <span class="btn-accent btn-disabled"><i class="fas fa-clock" aria-hidden="true"></i> Paper Soon</span>
+        <!-- <span class="btn-accent btn-disabled"><i class="fas fa-clock" aria-hidden="true"></i> Paper Soon</span> -->
+        <a href="https://dl.acm.org/doi/10.1145/3767308.3835207" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
+        <a href="https://github.com/HaoliangZhou/CoMPE" class="btn-accent"><i class="fab fa-github"></i> Code</a>
       </div>
     </div>
   </div>
@@ -494,8 +496,8 @@ author_profile: false
         <time>2024.10-2026.10</time>
         <div>
           <h3>面向**的****方法研究</h3>
-          <p>国家科技委基础加强计划领域基金，技术骨干</p>
-          <p>主要研究未知目标感知、知识增强的可解释大语言模型解译方法。参与项目申请书、结题(技术)报告等内容撰写。</p>
+          <p>国家某科委基础加强计划领域基金，核心成员</p>
+          <p>主要研究未知目标感知、知识增强的可解释大语言模型解译方法。参与项目申请、实施、结题过程，撰写800余页项目结题材料。</p>
         </div>
       </article>
       <article class="service-project-card">
